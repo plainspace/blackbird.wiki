@@ -24,3 +24,76 @@ As a user I want reminders of certain notes.
 
 original doc:
 https://docs.google.com/document/d/13ZXvJ76r0ag8NZdyR3bzC1IUygin24Oo6B_5KaJ6lH8/edit
+
+
+Stretch: Collect and share the things you want to remember.
+
+MVP: Collect the things you want remember.
+
+Alt: 	Collect the things you want to remember.
+Collect the things you want to remember and do.
+Collect the things you want to remember to do.
+
+
+
+
+
+Random notes and ideas: 
+
+Each list item should be a card.
+
+Use passcode lock option?
+
+Icons to choose from for lists:
+
+place
+person 
+game 
+book 
+movie 
+general 
+list 
+resto 
+food
+friend 
+note 
+text
+music
+
+full archive or archive for list?
+
+are we collecting things that we want to do or have done?
+
+
+
+User Stories: (moved to GH)
+
+As a user I can add a (kind of) note (text, photo, video, image from photos, location, voice memo?)
+- a title
+-  includes a body
+ - body may include text, photo, video, image from photos, location, voice memo?
+- timestamp
+- location stamp (optional)
+- list (tags)? (optional but defaults to ‘all’)
+- ‘remind me’ setting (at night, on weekend, during the day, when I’m at work, during business hours)
+
+As a user I can create a list (tag notes)
+  - Each list (tag) has an emoji (optional)
+
+As a user I can I can mark a note deleted or archived
+
+As a user I can see
+all my existing notes (all list)
+  -sort them (time)
+  -filter them (completed, archived)
+
+
+As a user I can view my lists (alpha, by date)
+
+As a user I can search for notes
+
+As a user I can set reminders
+
+===
+
+When __something happens___ , I want to __something to happen___ , so I can __do something___ .
